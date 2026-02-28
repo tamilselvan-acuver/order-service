@@ -1,0 +1,14 @@
+{
+  "type": "record",
+  "name": "OrderCreatedEvent",
+  "namespace": "com.acuver.orderservice.avro",
+  "fields": [
+    { "name": "orderId", "type": "long" },
+    { "name": "customerId", "type": "string" },
+    { "name": "productId", "type": "string" },
+    { "name": "quantity", "type": "int" },
+    { "name": "price", "type": "double" },
+    { "name": "status", "type": "string" },
+    { "name": "createdAt", "type": "string" }
+  ]
+}
